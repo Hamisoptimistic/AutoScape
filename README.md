@@ -69,7 +69,7 @@
 - **Independent Wallpaper Selection:** Set different feeds for your **Desktop** and **Lock Screen**.
 - **Archive Search for Bing:** Browse past Bing wallpapers by specific day, full month, or full year.
 - **Multi-Country Feeds:** Switch between 40+ Bing regions or match your Windows locale.
-- **0 MB Idle RAM:** Schedules automatic changes (`1h`, `3h`, `6h`, `12h`, or `Daily`) via Windows Task Scheduler so the app closes completely.
+- **0 MB Idle RAM:** Schedules automatic changes (`1h`, `3h`, `6h`, `12h`, or `Daily`) via Windows Task Scheduler so no system tray consuming your resources.
 - **3D Map Locations:** Open Bing photo locations in Google 3D Maps and save full-resolution originals.
 
 ---
@@ -78,7 +78,7 @@
 
 1. **Pick your setup:** Choose your wallpaper source, duration (`1h`, `3h`, `6h`, `12h`, or `Daily`), quality, and country.
 2. **Turn Auto ON:** AutoScape sets up a Windows Task Scheduler job.
-3. **Close the app:** No need to open it again—nothing runs in the background or system tray.
+3. **Close the app:** No need to open it again. nothing will run in the background or system tray.
 
 ---
 
