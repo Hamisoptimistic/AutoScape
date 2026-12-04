@@ -5,7 +5,7 @@
   AutoScape
 </h1>
 
-<p>4K wallpapers for Windows 10 &amp; 11 from Bing, Spotlight, Wallhaven, Pexels, and local folders — with <b>0 MB idle RAM</b>.</p>
+<p>Fresh 4K wallpapers for Windows, without a background app eating your RAM.</p>
 
 <p>
   <a href="https://github.com/Hamisoptimistic/AutoScape/releases/latest/download/AutoScape-Setup.exe">
