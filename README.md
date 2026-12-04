@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://github.com/Hamisoptimistic/AutoScape/releases/latest/download/AutoScape-Setup.exe">
-    <img src="https://img.shields.io/badge/Download%20Installer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download AutoScape Installer" />
+    <img src="https://img.shields.io/badge/Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download AutoScape Installer" />
   </a>
 </p>
 
