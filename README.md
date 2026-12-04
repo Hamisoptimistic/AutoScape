@@ -15,10 +15,8 @@
 
 <p>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 / 11" />
-  <img src="https://img.shields.io/badge/Idle%20RAM-0%20MB-brightgreen?style=flat-square" alt="0 MB Idle RAM" />
-  <a href="https://github.com/Hamisoptimistic/AutoScape/releases">
-    <img src="https://img.shields.io/github/downloads/Hamisoptimistic/AutoScape/total?style=flat-square&color=0078D4&label=Downloads" alt="Total Downloads" />
-  </a>
+  <img src="https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell 5.1+" />
+  <a href="https://github.com/Hamisoptimistic/AutoScape/releases"><img src="https://img.shields.io/github/downloads/Hamisoptimistic/AutoScape/total?style=flat-square&color=0078D4&label=Downloads" alt="Total Downloads" /></a>
   <img src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square" alt="MIT License" />
 </p>
 
