@@ -76,6 +76,14 @@
 
 ---
 
+## How it works
+
+1. **Pick your setup:** Choose your wallpaper source, duration (`1h`, `3h`, `6h`, `12h`, or `Daily`), quality, and country.
+2. **Turn Auto ON:** AutoScape sets up a Windows Task Scheduler job.
+3. **Close the app:** No need to open it again—nothing runs in the background or system tray.
+
+---
+
 ## Install
 
 Download **[`AutoScape-Setup.exe`](https://github.com/Hamisoptimistic/AutoScape/releases/latest/download/AutoScape-Setup.exe)** and run it (no admin required, installs to `%LOCALAPPDATA%`), or grab the portable `AutoScape.zip` from [Releases](https://github.com/Hamisoptimistic/AutoScape/releases).
