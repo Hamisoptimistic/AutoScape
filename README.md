@@ -84,7 +84,7 @@
 
 ## Install
 
-Download **[`AutoScape-Setup.exe`](https://github.com/Hamisoptimistic/AutoScape/releases/latest/download/AutoScape-Setup.exe)** and run it (no admin required, installs to `%LOCALAPPDATA%`), or grab the portable `AutoScape.zip` from [Releases](https://github.com/Hamisoptimistic/AutoScape/releases).
+Download **[`AutoScape-Setup.exe`](https://github.com/Hamisoptimistic/AutoScape/releases/latest/download/AutoScape-Setup.exe)** and run it (no admin required, installs to `%LOCALAPPDATA%`).
 
 ---
 
