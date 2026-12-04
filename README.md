@@ -20,6 +20,9 @@
   <img src="https://img.shields.io/badge/Active%20RAM-~50--60%20MB-blue?style=flat-square" alt="Active RAM" />
   <img src="https://img.shields.io/badge/Idle%20RAM-0%20MB-brightgreen?style=flat-square" alt="0 MB Idle RAM" />
   <img src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square" alt="MIT License" />
+  <a href="https://github.com/Hamisoptimistic/AutoScape/releases">
+    <img src="https://img.shields.io/github/downloads/Hamisoptimistic/AutoScape/total?style=flat-square&color=0078D4&label=Downloads" alt="Total Downloads" />
+  </a>
 </p>
 
 <br />
