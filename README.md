@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/PeakView_logo_vector.svg" width="34" height="34" alt="AutoScape Logo" align="absmiddle" />
+<img src="assets/PeakView_logo_vector.svg" width="128" height="128" alt="AutoScape Logo" align="absmiddle" />
 <h1>
   
   AutoScape
